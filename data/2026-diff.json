@@ -1,0 +1,624 @@
+{
+  "title": "1001 Movies You Must See Before You Die: 2021 → 2026 edition changes",
+  "previous_edition": 2021,
+  "edition": 2026,
+  "counts": {
+    "additions_entries": 20,
+    "additions_films": 21,
+    "removals": 20
+  },
+  "sources": [
+    {
+      "what": "Edition comparison (2021 vs 2026 transcriptions)",
+      "url": "https://blog.matthewhunt.com/2026/10/1001-movies-you-must-see-before-you-die.html"
+    },
+    {
+      "what": "2021 edition transcription (PDF)",
+      "url": "https://www.matthewhunt.com/blog/text/1001movies2021.pdf"
+    },
+    {
+      "what": "2026 edition transcription (PDF)",
+      "url": "https://www.matthewhunt.com/blog/text/1001movies2026.pdf"
+    }
+  ],
+  "notes": [
+    "Dune (2021) and Dune: Part Two (2024) share one entry in the 2026 edition, so 20 new entries hold 21 films.",
+    "Buffalo '66 is a reinstatement: it is not in the 2021 edition and returns in 2026.",
+    "Monos (2019) is in the 2020 edition but already absent from 2021, so it is not a 2026 removal. Some lists count it as one.",
+    "Dracula (1958) is in both the 2021 and 2026 editions. Some lists show it as a 2026 return.",
+    "Years, directors, IMDb and TMDb ids follow TMDb's catalog records, checked 2026-12-26."
+  ],
+  "additions": [
+    {
+      "entry": 1,
+      "films": [
+        {
+          "title": "Buffalo '66",
+          "year": 1998,
+          "director": "Vincent Gallo",
+          "imdb_id": "tt0118789",
+          "tmdb_id": 9464,
+          "original_title": null
+        }
+      ],
+      "note": "Reinstated: absent from the 2021 edition, back in 2026.",
+      "reinstated": true
+    },
+    {
+      "entry": 2,
+      "films": [
+        {
+          "title": "Quo Vadis, Aida?",
+          "year": 2021,
+          "director": "Jasmila Žbanić",
+          "imdb_id": "tt8633462",
+          "tmdb_id": 728118,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 3,
+      "films": [
+        {
+          "title": "Drive My Car",
+          "year": 2021,
+          "director": "Ryusuke Hamaguchi",
+          "imdb_id": "tt14039582",
+          "tmdb_id": 758866,
+          "original_title": "ドライブ・マイ・カー"
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 4,
+      "films": [
+        {
+          "title": "Summer of Soul (...Or, When the Revolution Could Not Be Televised)",
+          "year": 2021,
+          "director": "Questlove",
+          "imdb_id": "tt7378922",
+          "tmdb_id": 776527,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 5,
+      "films": [
+        {
+          "title": "Dune",
+          "year": 2021,
+          "director": "Denis Villeneuve",
+          "imdb_id": "tt1160419",
+          "tmdb_id": 438631,
+          "original_title": null
+        },
+        {
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "director": "Denis Villeneuve",
+          "imdb_id": "tt15239678",
+          "tmdb_id": 693134,
+          "original_title": null
+        }
+      ],
+      "note": "One book entry covering both films (Dune I–II).",
+      "label": "Dune: Part One and Part Two",
+      "reinstated": false
+    },
+    {
+      "entry": 6,
+      "films": [
+        {
+          "title": "Aftersun",
+          "year": 2022,
+          "director": "Charlotte Wells",
+          "imdb_id": "tt19770238",
+          "tmdb_id": 965150,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 7,
+      "films": [
+        {
+          "title": "RRR",
+          "year": 2022,
+          "director": "S. S. Rajamouli",
+          "imdb_id": "tt8178634",
+          "tmdb_id": 579974,
+          "original_title": "రౌద్రం రణం రుధిరం"
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 8,
+      "films": [
+        {
+          "title": "Anatomy of a Fall",
+          "year": 2023,
+          "director": "Justine Triet",
+          "imdb_id": "tt17009710",
+          "tmdb_id": 915935,
+          "original_title": "Anatomie d'une chute"
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 9,
+      "films": [
+        {
+          "title": "Barbie",
+          "year": 2023,
+          "director": "Greta Gerwig",
+          "imdb_id": "tt1517268",
+          "tmdb_id": 346698,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 10,
+      "films": [
+        {
+          "title": "Oppenheimer",
+          "year": 2023,
+          "director": "Christopher Nolan",
+          "imdb_id": "tt15398776",
+          "tmdb_id": 872585,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 11,
+      "films": [
+        {
+          "title": "The Zone of Interest",
+          "year": 2023,
+          "director": "Jonathan Glazer",
+          "imdb_id": "tt7160372",
+          "tmdb_id": 467244,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 12,
+      "films": [
+        {
+          "title": "Sing Sing",
+          "year": 2024,
+          "director": "Greg Kwedar",
+          "imdb_id": "tt28479262",
+          "tmdb_id": 1155828,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 13,
+      "films": [
+        {
+          "title": "The Brutalist",
+          "year": 2024,
+          "director": "Brady Corbet",
+          "imdb_id": "tt8999762",
+          "tmdb_id": 549509,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 14,
+      "films": [
+        {
+          "title": "Anora",
+          "year": 2024,
+          "director": "Sean Baker",
+          "imdb_id": "tt28607951",
+          "tmdb_id": 1064213,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 15,
+      "films": [
+        {
+          "title": "One Battle After Another",
+          "year": 2025,
+          "director": "Paul Thomas Anderson",
+          "imdb_id": "tt30144839",
+          "tmdb_id": 1054867,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 16,
+      "films": [
+        {
+          "title": "Sorry, Baby",
+          "year": 2025,
+          "director": "Eva Victor",
+          "imdb_id": "tt32843349",
+          "tmdb_id": 1205515,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 17,
+      "films": [
+        {
+          "title": "It Was Just an Accident",
+          "year": 2025,
+          "director": "Jafar Panahi",
+          "imdb_id": "tt36491653",
+          "tmdb_id": 1456349,
+          "original_title": "Un simple accident"
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 18,
+      "films": [
+        {
+          "title": "Sinners",
+          "year": 2025,
+          "director": "Ryan Coogler",
+          "imdb_id": "tt31193180",
+          "tmdb_id": 1233413,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 19,
+      "films": [
+        {
+          "title": "Weapons",
+          "year": 2025,
+          "director": "Zach Cregger",
+          "imdb_id": "tt26581740",
+          "tmdb_id": 1078605,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    },
+    {
+      "entry": 20,
+      "films": [
+        {
+          "title": "Sirāt",
+          "year": 2025,
+          "director": "Oliver Laxe",
+          "imdb_id": "tt32298285",
+          "tmdb_id": 1151272,
+          "original_title": null
+        }
+      ],
+      "note": null,
+      "reinstated": false
+    }
+  ],
+  "removals": [
+    {
+      "entry": 1,
+      "films": [
+        {
+          "title": "The Thin Red Line",
+          "year": 1998,
+          "director": "Terrence Malick",
+          "imdb_id": "tt0120863",
+          "tmdb_id": 8741,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 2,
+      "films": [
+        {
+          "title": "The Cabin in the Woods",
+          "year": 2012,
+          "director": "Drew Goddard",
+          "imdb_id": "tt1259521",
+          "tmdb_id": 22970,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 3,
+      "films": [
+        {
+          "title": "Phantom Thread",
+          "year": 2017,
+          "director": "Paul Thomas Anderson",
+          "imdb_id": "tt5776858",
+          "tmdb_id": 400617,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 4,
+      "films": [
+        {
+          "title": "BlacKkKlansman",
+          "year": 2018,
+          "director": "Spike Lee",
+          "imdb_id": "tt7349662",
+          "tmdb_id": 487558,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 5,
+      "films": [
+        {
+          "title": "Capernaum",
+          "year": 2018,
+          "director": "Nadine Labaki",
+          "imdb_id": "tt8267604",
+          "tmdb_id": 517814,
+          "original_title": "کفرناحوم"
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 6,
+      "films": [
+        {
+          "title": "Roma",
+          "year": 2018,
+          "director": "Alfonso Cuarón",
+          "imdb_id": "tt6155172",
+          "tmdb_id": 426426,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 7,
+      "films": [
+        {
+          "title": "Booksmart",
+          "year": 2019,
+          "director": "Olivia Wilde",
+          "imdb_id": "tt1489887",
+          "tmdb_id": 505600,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 8,
+      "films": [
+        {
+          "title": "Joker",
+          "year": 2019,
+          "director": "Todd Phillips",
+          "imdb_id": "tt7286456",
+          "tmdb_id": 475557,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 9,
+      "films": [
+        {
+          "title": "Little Women",
+          "year": 2019,
+          "director": "Greta Gerwig",
+          "imdb_id": "tt3281548",
+          "tmdb_id": 331482,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 10,
+      "films": [
+        {
+          "title": "Once Upon a Time... in Hollywood",
+          "year": 2019,
+          "director": "Quentin Tarantino",
+          "imdb_id": "tt7131622",
+          "tmdb_id": 466272,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 11,
+      "films": [
+        {
+          "title": "The Farewell",
+          "year": 2019,
+          "director": "Lulu Wang",
+          "imdb_id": "tt8637428",
+          "tmdb_id": 565310,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 12,
+      "films": [
+        {
+          "title": "The Lighthouse",
+          "year": 2019,
+          "director": "Robert Eggers",
+          "imdb_id": "tt7984734",
+          "tmdb_id": 503919,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 13,
+      "films": [
+        {
+          "title": "The Vast of Night",
+          "year": 2019,
+          "director": "Andrew Patterson",
+          "imdb_id": "tt6803046",
+          "tmdb_id": 565743,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 14,
+      "films": [
+        {
+          "title": "Ma Rainey's Black Bottom",
+          "year": 2020,
+          "director": "George C. Wolfe",
+          "imdb_id": "tt10514222",
+          "tmdb_id": 615667,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 15,
+      "films": [
+        {
+          "title": "Never Rarely Sometimes Always",
+          "year": 2020,
+          "director": "Eliza Hittman",
+          "imdb_id": "tt7772582",
+          "tmdb_id": 595671,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 16,
+      "films": [
+        {
+          "title": "Rocks",
+          "year": 2020,
+          "director": "Sarah Gavron",
+          "imdb_id": "tt9067182",
+          "tmdb_id": 575773,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 17,
+      "films": [
+        {
+          "title": "Saint Maud",
+          "year": 2020,
+          "director": "Rose Glass",
+          "imdb_id": "tt7557108",
+          "tmdb_id": 575776,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 18,
+      "films": [
+        {
+          "title": "Soul",
+          "year": 2020,
+          "director": "Pete Docter",
+          "imdb_id": "tt2948372",
+          "tmdb_id": 508442,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 19,
+      "films": [
+        {
+          "title": "Tenet",
+          "year": 2020,
+          "director": "Christopher Nolan",
+          "imdb_id": "tt6723592",
+          "tmdb_id": 577922,
+          "original_title": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "entry": 20,
+      "films": [
+        {
+          "title": "The Assistant",
+          "year": 2020,
+          "director": "Kitty Green",
+          "imdb_id": "tt9000224",
+          "tmdb_id": 627463,
+          "original_title": null
+        }
+      ],
+      "note": null
+    }
+  ]
+}

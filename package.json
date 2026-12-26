@@ -1,0 +1,37 @@
+{
+  "name": "1001-movies-2026-diff",
+  "version": "1.0.0",
+  "description": "What changed between the 2021 and 2026 editions of 1001 Movies You Must See Before You Die, plus a zero-dependency Letterboxd/IMDb checker.",
+  "type": "module",
+  "license": "(MIT AND CC0-1.0)",
+  "author": "Oleksii Gapchenko",
+  "bin": {
+    "check-watched": "bin/check-watched.mjs"
+  },
+  "exports": {
+    ".": "./src/match.mjs",
+    "./data/2026-diff.json": "./data/2026-diff.json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "1001-movies",
+    "letterboxd",
+    "imdb",
+    "film-list",
+    "dataset",
+    "csv"
+  ]
+}
